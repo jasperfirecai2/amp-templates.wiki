@@ -4,11 +4,11 @@ The tModLoader server will not automatically install mods for you, and while it 
 
 Since client and server need an exact mod match including version, the easiest way to get the mod files to put into the server is to download the mods on your client, and then make a modpack out of it in the in-game menus. 
 
-Next, using either the web interface or an SFTP connection to your instance (as amp user, not root on Linux), transfer the mod files into your configured mod folder. (these are stored by default in `Documents/My games/Terraria/ModLoader/Mods` on windows)
+Next, using either the web interface or an SFTP connection to your instance (as amp user, not root on Linux), transfer the mod files into your configured mod folder. (for the client these are stored by default in `Documents/My games/Terraria/ModLoader/Mods` on windows)
 If you want to use a modpack to set which mods to enable, create a folder name `ModPacks` (Case-sensitive!) in your configured mods folder, and enter your modpack file there (should be a `.json` in `Documents/My games/Terraria/ModLoader/Mods/ModPacks`). Then in the configuration set the modpack name to the name of that file without the `.json` extension.
 
 This modpack file can be made manually, as it is an array of the mod names (which is the file name minus the extension) as strings.
 
 Mods that are 'client-side only' still need to be present on the server, because joining players will have the active mods synced to the server, including visual or music only mods
 
-Keep in mind that mods can impact your servers load time, world generation, performance and stability. Please use mods with care.
+Keep in mind that mods can impact your servers load time, world generation, performance and stability. Please use mods with care. In some cases generating the world on client and transferring it over can be more reliable. tModLoader server does not support the 'xl' world size some mods add.
