@@ -6,6 +6,8 @@ It is possible for the tModLoader server to install mods for you on linux hosts,
 
 Since client and server need an exact mod match including version, the easiest way to get the mod files to put into the server is to download the mods on your client, and then make a modpack out of it in the in-game menus. 
 
+#### The install options are not mutually exclusive, you can do a combination of the two, assuming you are on 1.4+
+
 ### Option 1 (recommended for easy setup)
 In the **Modpacks** menu in-game, there is a button on a modpack called **Export Pack Instance**. This will Create a folder for your pack in the install directory containing your mods and mod configs, and also an install.txt if you wish to use the utility tool(`File manager -> DedicatedServerUtils`) to install mods for you (or use AMP's tool under **SteamCMD and Updates** in the settings). The entire contents of the `SaveData` subdirectory can be uploaded via file browser or FTP (_as amp user, not root/admin_) into the `ModLoader` folder of your instance. This is easier with FTP due to the folder structure.
 
