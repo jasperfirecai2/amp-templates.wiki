@@ -28,3 +28,9 @@ Setup is mostly the same with a few exceptions:
 The tModLoader server will not automatically install mods for you, and while it is possible to browse and install mods using the command line, it is not recommended, and this menu is not visible in the default configuration.
 
 For installing modpacks manually, only option 2 is available for 1.3 or older
+
+# Mod configurations
+
+Mod configuration files are stored in a user directory, and sadly cannot be configured otherwise. This root user directory is
+* `<document directory>\My Games\Terraria\tModLoader` on Windows (along the lines of `C:\Windows\ServiceProfiles\NetworkService\documents\my games\terraria` on windows server)
+*  `/.local/share/Terraria/tModLoader` For Linux
